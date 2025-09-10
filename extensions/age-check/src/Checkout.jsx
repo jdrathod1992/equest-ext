@@ -100,7 +100,9 @@ function Extension() {
       <Checkbox onChange={() => setIsChecked(!isChecked)} checked={isChecked}>
         Please confirm you are over 21
       </Checkbox>
-      {showError && isChecked === false && <Text appearance="critical">Please confirm your age.</Text>}
+      {showError && isChecked === false && (
+        <Text appearance="critical">Please confirm your age.</Text>
+      )}
       {isItCalifornia && hasCbdProduct && (
         <Banner
           status="warning"
@@ -112,7 +114,7 @@ function Extension() {
               : Consuming this product during pregnancy exposes your child to
               delta-9-THC, which can affect your child’s behavior and learning
               ability. For more information go to{" "}
-              <Link url="http://www.p65warnings.ca.gov/cannabis">
+              <Link target="_blank" to="http://www.p65warnings.ca.gov/cannabis">
                 http://www.p65warnings.ca.gov/cannabis
               </Link>
             </>
